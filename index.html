@@ -42,7 +42,7 @@
       </nav>
     </header>
     <h1>Privacy policy</h1>
-    <p class="muted">Last updated: 9 December 2026</p>
+    <p class="muted">Last updated: 21 December 2026</p>
     <p>This policy covers eTalyp: its website (the common address etalyp.datmddi.edu.tm and the universities' own addresses in eTalyp, where they have one) and the eTalyp mobile app (iOS and Android). eTalyp is an information system shared by several universities: their students, teachers and staff, and the students' parents, work in it. The system is run by the Dowletmammet Azadi Turkmen National Institute of World Languages.</p>
 
     <h2>Who is responsible for the data</h2>
@@ -73,12 +73,12 @@
       <li>Account: username and password. The password is kept only as a one-way hash and is never stored in plain text. If you turned on two-step sign-in, the key of the authenticator app is kept, and the recovery codes only as hashes. The chosen language and colour theme.</li>
       <li>Contact (Habarlaşmak): what you write to your university's administrator (subject and text) and the replies; the universities' administrators write to the root administrator of eTalyp the same way. Only you and your university's administrators see your conversation (an administrator's conversation with root: that administrator and root). A conversation, open or closed, is deleted 30 days after its last message.</li>
       <li>Mailings: the messages the administrators, the academic office, the dean's office or a curator send to students, teachers and parents, the files attached to the emails, and to whom, when and how each message went and whether it arrived.</li>
-      <li>Technical data: the IP address and the browser or device name at sign-in and in the action log; failed sign-in attempts; the browsers, addresses and phones that have signed in to a login before. This is for security. The website keeps in the browser only what it needs to work: the sign-in cookies (the session and the protection against forged requests), a browser mark (up to 30 days) by which the server recognises a browser it knows, the chosen language and look, the chosen university and drafts. There are no advertising or analytics cookies.</li>
+      <li>Technical data: the IP address and the browser or device name at sign-in and in the action log; the IP address, the page asked for and the time in the server's technical logs; failed sign-in attempts; the browsers, addresses and phones that have signed in to a login before. This is for security. The website keeps in the browser only what it needs to work: the sign-in cookies (the session and the protection against forged requests), a browser mark (up to 30 days) by which the server recognises a browser it knows, the chosen language and look, the chosen university and drafts. There are no advertising or analytics cookies.</li>
     </ul>
 
     <h2>Messages and notifications</h2>
     <ul>
-      <li>Mailings are sent by the administrators, the academic office and the dean's office, and by a curator to the students of their groups. A student or teacher who has the app gets the message as a notification; if it has not reached the phone within 30 minutes, an SMS goes instead. The sender may choose SMS only or notifications only instead. Parents get messages by SMS or email. An email may carry an attached file.</li>
+      <li>Mailings are sent by the administrators to everyone, by the academic office to the deans, deputy deans and heads of chairs, by the dean's office to its faculty, and by a curator to the students of their groups. A student or teacher who has the app gets the message as a notification; if it has not reached the phone within 30 minutes, an SMS goes instead. The sender may choose SMS only or notifications only instead. Parents get messages by SMS or email. An email may carry an attached file.</li>
       <li>Students and teachers read the full text of the mailings they got in Received messages, on the website and in the app (Profile → Received messages).</li>
       <li>SMS go through the SMS modem of eTalyp and the mobile operator, emails from the eTalyp mailbox; the modem and the mailbox are shared by all the universities. An SMS that has waited more than 24 hours is not sent; staff can send it again.</li>
       <li>Notifications (push) are delivered by Google (Firebase Cloud Messaging) and Apple (Apple Push Notification service). A notification may contain a subject, a lesson number, a date, a grade, a child's name, the title of an announcement or the text of a mailing.</li>
@@ -93,7 +93,7 @@
       <li>Installation identifier: the app makes a random identifier once, keeps it in the phone's secure storage and sends it to the server only when signing in (X-Device-Id). It is used only for security: when sign-in to a login is paused after wrong passwords, the server recognises a phone that signed in to that login before and does not hold it back. The server keeps only a hash of it, not the identifier itself, and for no longer than 30 days after the last sign-in from that phone. It says nothing about the phone or the person and is not used for advertising or tracking.</li>
       <li>Sign-in keys are kept in the phone's secure storage (iOS Keychain, Android Keystore). The password is not stored on the phone. So that screens open without a connection, the app keeps the data its screens last loaded in its own folder on the phone; other apps do not read it and it is left out of the phone's backups. At sign-out the app deletes the sign-in keys, this data and any marks not yet sent.</li>
       <li>Password recovery (where the university has turned it on), for students, teachers and parents: the phone number you enter is checked against the one in your account and a code is sent to it by SMS; a parent's login is their phone number.</li>
-      <li>Notifications (push): if you allow them, the phone's notification token and the app version are kept on the server with your sign-in. Only the last person who signed in on a phone gets its notifications: signing in takes the token from the earlier sign-in, also in another university. After signing out, once the phone has told the server, no more notifications come to the phone and the token is deleted.</li>
+      <li>Notifications (push): if you allow them, the phone's notification token, the app version and language are kept on the server with your sign-in. Notifications come in the app's language. Only the last person who signed in on a phone gets its notifications: signing in takes the token from the earlier sign-in, also in another university. After signing out, once the phone has told the server, no more notifications come to the phone and the token is deleted.</li>
       <li>The app does not use location, contacts, the camera, the microphone, or the photos and files on the phone.</li>
       <li>The app has no ads, no analytics and no tracking.</li>
     </ul>
@@ -110,7 +110,7 @@
     <p>The data is not sold and is not shared with anyone for advertising.</p>
 
     <h2>Who sees the data</h2>
-    <p>Everyone sees only their own university's data, and only what their role allows: a student their own data; a parent their own children's; a teacher the groups they teach, and a curator also sends mailings to the students of their groups; a head of chair the lessons, substitutions and summaries of the chair's teachers; a dean's office its own faculty; the practice reviewer only the practice lineup; the rectorate the summaries and reports of the whole university (read-only); the academic office and the administrators all the data of their university; the root administrator of eTalyp (root) the data of every university. Data is given to third parties only where the law requires it.</p>
+    <p>Everyone sees only their own university's data, and only what their role allows: a student their own data; a parent their own children's; a teacher the groups they teach, and a curator also sends mailings to the students of their groups; a head of chair the lessons, substitutions and summaries of the chair's teachers; a dean's office its own faculty; the practice reviewer, by default, only the practice lineup; the rectorate the summaries and reports of the whole university (read-only by default); the academic office and the administrators all the data of their university; the root administrator of eTalyp (root) the data of every university. The university's administrator may narrow or widen the rights of a role on the Role permissions page: the role then works in the item given as the academic office does (a dean's office within its faculty, a head of chair within the chair). Data is given to third parties only where the law requires it.</p>
     <p>Exceptions. The rating of the question of the day: there participants of one university see each other's names and points (see The question of the day and the rating). Checking a document by its QR code: anyone who has a certificate or transcript with a QR code sees, on the Document check page, the kind of document, its number and date, the university that issued it and the holder's name as first letters only.</p>
 
     <h2>Where the data is kept</h2>
@@ -123,6 +123,7 @@
       <li>Conversations in the Contact section: 30 days after their last message.</li>
       <li>Mailings with their messages and files, Received messages included: 365 days.</li>
       <li>The action log: 365 days.</li>
+      <li>The server's technical logs (IP address, page, time of the request): 14 days.</li>
       <li>Failed sign-in attempts: a day (longer while a sign-in pause lasts); browsers, addresses and phones known for sign-in: 30 days after the last sign-in from them.</li>
       <li>A website session ends at sign-out or after a long idle time; the app's keys expire too.</li>
     </ul>
